@@ -4,6 +4,12 @@
     <meta charset="utf-8">
     <title>Cocoa Webring</title>
     <script src="members.js"></script>
+    <img src="top-cloud.TCJ5qnmT_Zm9cyl.webp" alt="clouds" class="top-cloud">
+    <nav>
+
+      <a href="index.html" target="_self" class="nav-link">Home</a>
+      <a href="join.html" target="_self" class="nav-link">Join Instructions</a>
+    </nav>
     <script>
       // Based on Webringu by PetraPixel (https://petrapixel.neocities.org/coding/webringu)
       document.addEventListener("DOMContentLoaded", function () {
@@ -42,24 +48,14 @@
         location.replace(members[target].url);
       });
     </script>
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <h1>Cocoa Webring</h1>
     <p>This is a webring for the Hack Club Cocoa event.</p>
     <h2>Members</h2>
     <ul id="members"></ul>
-    <p>To join, clone <a href="https://github.com/Tacocat991763/cocoa-webring/tree/main">this repo</a>, then add your website to the end of the list in members.js (right above the <code>];</code>) using this format:</p>
-    <pre><code>  {
-    url: "https://your-domain-here",
-    title: "website-name-here"
-  },</code></pre>
-    <p>Then submit a PR to this repo. Once I approve it, add this code to your website somewhere visible:</p>
-    <pre><code>&lt;div&gt;
-    &lt;a href="https://tacocat991763.github.io/cocoa-webring/"&gt;&lt;b&gt;Cocoa Webring&lt;/b&gt;&lt;/a&gt;&lt;br /&gt;
-    &lt;a href="https://tacocat991763.github.io/cocoa-webring/?action=previous"&gt;previous&lt;/a&gt;
-    &lt;a href="https://tacocat991763.github.io/cocoa-webring/?action=random"&gt;random&lt;/a&gt;
-    &lt;a href="https://tacocat991763.github.io/cocoa-webring/?action=next"&gt;next&lt;/a&gt;
-&lt;/div&gt;</code></pre>
+
     <p>Happy coding!</p>
     <div>
       <a href="https://tacocat991763.github.io/cocoa-webring/"><b>Cocoa Webring</b></a><br />

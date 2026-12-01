@@ -1,0 +1,59 @@
+    :root,:host {
+        --font-sans: "Fredoka", ui-sans-serif, system-ui, sans-serif;
+        --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        --black: #000;
+        --white: #fff;
+
+        --font-weight-medium: 500;
+        --font-weight-semibold: 600;
+
+        --default-font-family: var(--font-sans);
+        --default-mono-font-family: var(--font-mono);
+        --font-display: "Cherry Bomb One", system-ui, sans-serif;
+
+
+        --chocolate-300: #b88e80;
+        --chocolate-500: #7a5547;
+        --chocolate-700: #5c3d31;
+        --pastel-blue-300: #c4dfe4;
+        --pastel-blue-500: #a3b8bd;
+        --pastel-blue-700: #819598;
+        --pastel-pink-300: #f0a5b8;
+        --pastel-pink-500: #cf8ca0;
+        --pastel-pink-700: #b87c8e;
+        --pastel-yellow-300: #fdf3c1;
+        --pastel-yellow-500: #e0d691;
+        --pastel-yellow-700: #c4b66a
+
+    }
+
+body {
+    background-image: url("site-bg-no-cloud.CKz48wRc_2emBFi.webp");
+    background-repeat:cover;
+    background-size: cover;
+}
+
+head {
+        font-family: var(--font-display);
+    }
+h1 {
+    font-family: var(--font-display);
+    color: var(--chocolate-500);
+}
+nav a.nav-link {
+    color: var(--chocolate-700);
+    font-style: italic;
+    font-family: var(--font-display);
+}
+nav {
+    
+}
+img.top-cloud {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 50%;
+    height: auto;
+    z-index: -1;
+}
+
